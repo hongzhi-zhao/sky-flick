@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky Flick — 60-Second Booth Aim Challenge</title>
+<meta name="description" content="A one-minute aim and reaction mini-game designed for esports event booths. Original artwork, no downloads, works offline.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand">SKY FLICK<small>60-SECOND BOOTH AIM CHALLENGE</small></div>
+    <div class="hud" aria-label="Game status">
+      <div class="stat"><b id="hudTime">60.0</b><span>SECONDS</span></div>
+      <div class="stat"><b id="hudScore">0</b><span>SCORE</span></div>
+      <div class="stat"><b id="hudCombo">x0</b><span>COMBO</span></div>
+      <div class="stat"><b id="hudAcc">—</b><span>ACCURACY</span></div>
+    </div>
+  </header>
+
+  <div id="stageWrap">
+    <canvas id="game" aria-label="Sky Flick game arena. Click or tap targets to score."></canvas>
+    <div id="countdown" hidden>3</div>
+
+    <section class="overlay" id="attractScreen">
+      <div class="card">
+        <h1>SKY FLICK</h1>
+        <p class="tagline">One minute. Every flick counts.<br>Hit targets fast, build your combo, beat the daily best.</p>
+        <div class="howto">
+          <div><b>◎</b>Click / tap targets<br>Red 10 · Purple 25 · Gold 50</div>
+          <div><b>⚡</b>Faster = more points<br>Sub-300ms hits earn a bonus</div>
+          <div><b>×5</b>Combo bonus<br>Streaks add extra points</div>
+        </div>
+        <button class="btn" id="startBtn">START — 60 SECONDS</button>
+        <p id="dailyBest" style="margin-top:14px;font-weight:700"></p>
+        <h2 style="margin-top:10px">Daily Leaders</h2>
+        <div id="attractBoard"></div>
+        <p style="opacity:.7;font-size:13px">Mouse, touch, or <span class="kbd">Space</span> to start · <span class="kbd">P</span> pause</p>
+      </div>
+    </section>
+
+    <section class="overlay" id="pauseScreen" hidden>
+      <div class="card">
+        <h2>Paused</h2>
+        <p class="tagline">Booth operator pause. The clock is frozen.</p>
+        <button class="btn" id="resumeBtn">RESUME</button>
+      </div>
+    </section>
+
+    <section class="overlay" id="endScreen" hidden>
+      <div class="card">
+        <h2>Time! Your grade</h2>
+        <div class="grade" id="endGrade">D</div>
+        <div class="statsGrid">
+          <div><b id="endScore">0</b><span>SCORE</span></div>
+          <div><b id="endAcc">0%</b><span>ACCURACY</span></div>
+          <div><b id="endAvg">—</b><span>AVG REACTION</span></div>
+          <div><b id="endFast">—</b><span>FASTEST HIT</span></div>
+          <div><b id="endCombo">x0</b><span>BEST COMBO</span></div>
+          <div><b id="endHits">—</b><span>BREAKDOWN</span></div>
+        </div>
+        <div id="saveRow">
+          <label for="initials" style="font-weight:700">You made the board! Enter initials:</label><br><br>
+          <input id="initials" maxlength="8" value="AAA" autocomplete="off">
+          <button class="btn" id="saveBtn" style="padding:11px 22px;font-size:16px">SAVE SCORE</button>
+        </div>
+        <div class="btnrow">
+          <button class="btn" id="againBtn">PLAY AGAIN</button>
+          <button class="btn secondary" id="attractBtn">BACK TO START</button>
+        </div>
+        <h2 style="margin-top:18px">Daily Leaders</h2>
+        <div id="endBoard"></div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <button id="pauseBtn">Pause</button>
+    <button id="resetBtn">Reset</button>
+    <button id="soundBtn">Sound: On</button>
+    <button id="motionBtn">Motion: Full</button>
+    <button id="fsBtn">Fullscreen</button>
+    <span class="spacer"></span>
+    <span>Booth-ready · works offline · scores stay on this device</span>
+    <button id="clearBtn">Clear scores</button>
+  </footer>
+</div>
+<script src="game-logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

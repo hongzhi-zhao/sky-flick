@@ -1,0 +1,19 @@
+✔ deterministic RNG repeats for same seed (2.368922ms)
+✔ difficulty ramps: spawn interval shrinks, concurrency grows (0.45328ms)
+✔ spawn respects maxConcurrent and arena margins (0.528292ms)
+✔ hit test geometry: center hits, far point misses, edge inclusive (0.26047ms)
+✔ scoring: base + reaction bonus + combo bonus from 5th hit (0.515693ms)
+✔ reaction bonus fades with slower reactions (0.195043ms)
+✔ miss and expiry reset combo; expiry counts separately (0.263415ms)
+✔ accuracy, summary and grades (0.237716ms)
+✔ leaderboard sorts, caps at 10, sanitizes names (1.291066ms)
+✔ simulated 60s session: invariants hold end-to-end (3.192898ms)
+✔ applyHit on unknown target is a safe no-op (0.403415ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 148.910361

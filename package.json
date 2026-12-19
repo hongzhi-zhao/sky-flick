@@ -1,0 +1,1 @@
+{"description":"Sky Flick — 60-second booth aim challenge (Cloud9 x JetBrains Hackathon, Category 3)","license":"MIT","name":"sky-flick","private":true,"scripts":{"serve":"python3 -m http.server 8000","test":"node --test tests/game-logic.test.js"},"version":"1.0.0"}
