@@ -86,7 +86,7 @@ JetBrains Junie
 
 **Working demo:** https://hongzhi-zhao.github.io/sky-flick/
 
-**Demo video (YouTube, ≤ 3:00, public):** [paste link after upload]
+**Demo video (YouTube, ≤ 3:00, public):** https://youtu.be/oyaY3UU7RBI
 
 **Bonus prize link:** https://github.com/hongzhi-zhao/sky-flick/blob/main/AI_SHOWCASE.md
 
@@ -111,7 +111,7 @@ assets, names, or artwork are used; the game is unaffiliated with Riot Games.
 - [x] Junie session done; `.junie/` committed; tooling text finalized
 - [x] Public repo pushed 2026-12-25 with `LICENSE`; README renders correctly
 - [x] Pages demo live 2026-12-25 (HTTP 200, title verified); full-loop playtest pending
-- [ ] YouTube video public, ≤ 3:00, English narration/subtitles, no
-      third-party music/trademarks; link opens logged-out
+- [x] YouTube video public 2026-12-26, 83 s, English subtitles burned in,
+      no third-party music/trademarks: https://youtu.be/oyaY3UU7RBI
 - [ ] All Devpost text in English; Category 3 selected; bonus link added
 - [ ] Submit ≥ 1 day before 2027-01-13 03:00 (Beijing); screenshot confirmation
