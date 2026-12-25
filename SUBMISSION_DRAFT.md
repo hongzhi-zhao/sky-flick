@@ -1,19 +1,16 @@
 # Devpost Submission Draft — Cloud9 x JetBrains (Category 3)
 
-Status: DRAFT. Nothing has been registered or submitted. Registration, repo
-publication, video upload, and final submission are done personally by the
-account holder after review. Deadline: **2027-01-12 11:00 Pacific Time**
+Status: DRAFT. Devpost registration done and hackathon joined (2026-12-25);
+JetBrains trial codes redeemed and the Junie session completed (see
+`JETBRAINS_SETUP.md`). Repo publication, video upload, and final submission
+still pending account-holder review. Deadline: **2027-01-12 11:00 Pacific Time**
 (2027-01-13 03:00 Beijing). Submit early; do not edit after the deadline.
 
 ## Registration steps (account holder, in order)
 
-1. Go to https://cloud9.devpost.com and click **Join Hackathon**.
-2. Create a free Devpost account (email + password, or GitHub/Google sign-in).
-   Use an email you check daily — trial codes and winner forms go there.
-3. Complete the Devpost profile (name, location: China). Devpost may ask for
-   skills/interests; only required fields matter for eligibility.
-4. Wait for the JetBrains trial-code email (within 5 business days of joining).
-   Then complete `JETBRAINS_SETUP.md` (WebStorm session + commit `.idea/`).
+1. ~~Join the hackathon on Devpost~~ — done 2026-12-25.
+2. ~~JetBrains trial codes~~ — All Products Pack + AI Ultimate redeemed
+   2026-12-25; Junie CLI session completed (see `JETBRAINS_SETUP.md`).
 5. Create the public GitHub repo (suggested: `hongzhi-zhao/sky-flick`),
    push this folder including `LICENSE`, enable GitHub Pages for the demo.
 6. Record and upload the public YouTube demo (`VIDEO_SCRIPT.md`, ≤ 3:00).
@@ -72,16 +69,18 @@ hit rates) so top grades require both speed and accuracy. The complete loop
 — attract → countdown → 60 s play → score screen → clean reset — was
 verified end-to-end, including a simulated full session in the test suite.
 
-**Tooling explanation (JetBrains use — finalize after the real session):**
+**Tooling explanation (JetBrains use):**
 
-Built with **JetBrains WebStorm**: [inspections, debugger verification of
-combo/expiry logic, run configurations for tests and local server — replace
-with specifics]. The `.idea/` folder is committed as evidence. [If Junie/Air
-was used: add one honest sentence + link to AI_SHOWCASE.md.] GRID data was
-not used (optional for Category 3); all artwork is original Canvas drawing.
+Built with **JetBrains Junie** (AI Coding Agent, CLI 26.12.2). Junie
+reviewed spawn fairness in the pure rules engine, fixed a real edge case
+where targets could spawn outside very small arenas, and added the matching
+regression test; the diff was reviewed before acceptance and the suite is
+12/12 green. Agent conventions are committed in `.junie/guidelines.md`;
+details in `AI_SHOWCASE.md`. GRID data was not used (optional for
+Category 3); all artwork is original Canvas drawing.
 
 **Built with (tags):** JavaScript, HTML5 Canvas, CSS, Node.js (tests),
-JetBrains WebStorm[, Junie]
+JetBrains Junie
 
 **Code repository:** https://github.com/hongzhi-zhao/sky-flick  ← create & push
 
@@ -96,20 +95,20 @@ JetBrains WebStorm[, Junie]
 Open the demo link (or `index.html` from the repo). Click START, click/tap
 targets for 60 seconds. No login. Leaderboard: finish a run, save initials;
 open `?leaderboard=1` for the second-screen view. Tests: `node --test
-tests/game-logic.test.js` (11 tests). Works offline after first load.
+tests/game-logic.test.js` (12 tests). Works offline after first load.
 
 ## AI-use disclosure
 
 AI assistance was used to draft code and test scaffolding. Game design,
 balance thresholds, artwork, and all final code were reviewed and verified
 by the author; correctness is backed by the automated test suite in the
-repo. JetBrains tool usage claimed above reflects the actual IDE session
-recorded in the repo history (`.idea/`, commits). No third-party game
+repo. JetBrains tool usage claimed above reflects the actual Junie session
+recorded in the repo history (`.junie/`, commits). No third-party game
 assets, names, or artwork are used; the game is unaffiliated with Riot Games.
 
 ## Pre-submit checklist
 
-- [ ] WebStorm session done; `.idea/` committed; tooling text finalized
+- [x] Junie session done; `.junie/` committed; tooling text finalized
 - [ ] Public repo with `LICENSE` visible in About; README renders correctly
 - [ ] Demo link works in a private window; game completes a full loop
 - [ ] YouTube video public, ≤ 3:00, English narration/subtitles, no

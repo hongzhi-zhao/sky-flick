@@ -1,3 +1,16 @@
+# JetBrains Setup — Completed 2026-12-25
+
+Done for real on 2026-12-25: JetBrains account created (GitHub sign-in),
+All Products Pack + AI Ultimate trial codes redeemed (AI Ultimate valid
+through 2027-02-24), Junie CLI 26.12.2 installed and authenticated, and
+Junie completed one bounded task on this project — spawn-fairness review,
+small-arena spawn fix in `game-logic.js`, regression test added, suite
+12/12 green. Diff reviewed before acceptance. `.junie/guidelines.md`
+committed as agent conventions. WebStorm was not used; the tooling claim
+is Junie only. The original plan is kept below for reference.
+
+---
+
 # JetBrains Setup — Required Before Submission
 
 The hackathon requires the project to be **built using at least one JetBrains tool**

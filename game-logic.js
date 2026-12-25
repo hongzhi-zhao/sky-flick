@@ -65,14 +65,14 @@
     const type = pickType(rng);
     const cfg = TARGET_TYPES[type];
     const radius = Math.max(14, Math.round(cfg.radius * diff.radiusScale));
-    const margin = radius + 8;
-    const width = Math.max(margin * 2 + 1, arena.width);
-    const height = Math.max(margin * 2 + 1, arena.height);
+    if (!(arena.width >= radius * 2 && arena.height >= radius * 2)) return null;
+    const marginX = Math.min(radius + 8, arena.width / 2);
+    const marginY = Math.min(radius + 8, arena.height / 2);
     const target = {
       id: state.nextId++,
       type,
-      x: margin + rng() * (width - margin * 2),
-      y: margin + rng() * (height - margin * 2),
+      x: marginX + rng() * (arena.width - marginX * 2),
+      y: marginY + rng() * (arena.height - marginY * 2),
       radius,
       bornAt: nowMs,
       expiresAt: nowMs + cfg.lifetimeMs,

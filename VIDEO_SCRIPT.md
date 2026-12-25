@@ -16,12 +16,12 @@ for gameplay (cuts allowed between sections, not inside a run).
 | 1:20–1:40 | Score screen: grade, accuracy, avg/fastest reaction, best combo. Type initials, save. | "Every run ends with a grade and real performance stats: accuracy, average reaction time, fastest hit. Qualify, and your initials go on the daily board." |
 | 1:40–1:55 | Press Play Again briefly, then Reset to attract screen. Show idle auto-return if time permits (or state it). | "Booth-ready means clean resets. Players cycle in under a minute, and the game returns to the attract screen on its own." |
 | 1:55–2:08 | Second window/monitor: `?leaderboard=1`. Save a score on screen 1, watch screen 2 update. | "A second-screen leaderboard updates live — and everything works offline. Scores live on the booth device." |
-| 2:08–2:20 | JetBrains WebStorm: project tree, run tests (11 pass), `.idea` in repo. End card: repo + demo URLs (text). | "Built and tested in JetBrains WebStorm. Pure game logic, eleven automated tests, zero dependencies. Sky Flick — see you at the booth." |
+| 2:08–2:20 | Terminal: Junie CLI session summary + `npm test` (12 pass), `.junie/guidelines.md` in repo. End card: repo + demo URLs (text). | "Built with JetBrains Junie. Pure game logic, twelve automated tests, zero dependencies. Sky Flick — see you at the booth." |
 
 ## Recording notes
 
-- Do the WebStorm segment only after the real WebStorm session (see
-  `JETBRAINS_SETUP.md`); do not stage IDE evidence you did not produce.
+- The Junie segment shows the real CLI session and test run; do not stage
+  tool evidence you did not produce.
 - If narration is recorded in Chinese, add burned-in English subtitles
   (submission materials must be in English or translated).
 - Upload as **public** on YouTube; paste the link into Devpost. Title suggestion:

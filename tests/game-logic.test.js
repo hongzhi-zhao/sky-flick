@@ -30,6 +30,23 @@ test('spawn respects maxConcurrent and arena margins', () => {
   }
 });
 
+test('spawns fit small arenas and are skipped when the target cannot fit', () => {
+  for (const arena of [{ width: 68, height: 68 }, { width: 70, height: 120 }, { width: 120, height: 70 }]) {
+    const s = L.createGameState();
+    const values = [0, 0.999, 0.999];
+    const t = L.spawnTarget(s, () => values.shift(), 0, arena);
+    assert.ok(t);
+    assert.ok(t.x >= t.radius && t.x <= arena.width - t.radius);
+    assert.ok(t.y >= t.radius && t.y <= arena.height - t.radius);
+  }
+  for (const arena of [{ width: 67, height: 120 }, { width: 120, height: 67 }]) {
+    const s = L.createGameState();
+    assert.equal(L.spawnTarget(s, () => 0, 0, arena), null);
+    assert.equal(s.targets.length, 0);
+    assert.equal(s.nextId, 1);
+  }
+});
+
 test('hit test geometry: center hits, far point misses, edge inclusive', () => {
   const t = { x: 100, y: 100, radius: 30 };
   assert.equal(L.hitTest(t, 100, 100), true);

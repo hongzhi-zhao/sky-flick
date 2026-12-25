@@ -1,19 +1,24 @@
-✔ deterministic RNG repeats for same seed (2.368922ms)
-✔ difficulty ramps: spawn interval shrinks, concurrency grows (0.45328ms)
-✔ spawn respects maxConcurrent and arena margins (0.528292ms)
-✔ hit test geometry: center hits, far point misses, edge inclusive (0.26047ms)
-✔ scoring: base + reaction bonus + combo bonus from 5th hit (0.515693ms)
-✔ reaction bonus fades with slower reactions (0.195043ms)
-✔ miss and expiry reset combo; expiry counts separately (0.263415ms)
-✔ accuracy, summary and grades (0.237716ms)
-✔ leaderboard sorts, caps at 10, sanitizes names (1.291066ms)
-✔ simulated 60s session: invariants hold end-to-end (3.192898ms)
-✔ applyHit on unknown target is a safe no-op (0.403415ms)
-ℹ tests 11
+
+> sky-flick@1.0.0 test
+> node --test tests/game-logic.test.js
+
+✔ deterministic RNG repeats for same seed (2.263581ms)
+✔ difficulty ramps: spawn interval shrinks, concurrency grows (0.373209ms)
+✔ spawn respects maxConcurrent and arena margins (0.536143ms)
+✔ spawns fit small arenas and are skipped when the target cannot fit (0.337696ms)
+✔ hit test geometry: center hits, far point misses, edge inclusive (0.200942ms)
+✔ scoring: base + reaction bonus + combo bonus from 5th hit (0.426729ms)
+✔ reaction bonus fades with slower reactions (0.138117ms)
+✔ miss and expiry reset combo; expiry counts separately (0.207671ms)
+✔ accuracy, summary and grades (0.368632ms)
+✔ leaderboard sorts, caps at 10, sanitizes names (1.44169ms)
+✔ simulated 60s session: invariants hold end-to-end (2.567636ms)
+✔ applyHit on unknown target is a safe no-op (0.208963ms)
+ℹ tests 12
 ℹ suites 0
-ℹ pass 11
+ℹ pass 12
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 148.910361
+ℹ duration_ms 140.35733

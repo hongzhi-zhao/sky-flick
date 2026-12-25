@@ -58,7 +58,7 @@ index.html?leaderboard=1
 | `styles.css` | Booth UI styling (large type, high contrast) |
 | `game-logic.js` | Pure, DOM-free rules: spawning, scoring, combo, grades, leaderboard. Runs identically in browser and Node |
 | `app.js` | Canvas rendering, input, WebAudio blips (no audio files), booth controls |
-| `tests/game-logic.test.js` | 11 automated tests (`node --test`), incl. a simulated full 60 s session |
+| `tests/game-logic.test.js` | 12 automated tests (`node --test`), incl. a simulated full 60 s session |
 
 Design notes:
 
@@ -66,20 +66,20 @@ Design notes:
   tests and replays; rendering never mutates scoring rules.
 - **No dependencies, no build step:** vanilla HTML/CSS/JS + Canvas 2D. The whole
   game is a few small text files and runs from a USB stick if needed.
-- **JetBrains workflow:** the project is structured for JetBrains WebStorm
-  (see `JETBRAINS_SETUP.md`): run configurations for the test suite and a static
-  server, inspections, and the built-in debugger. Evidence (`.idea/`) is committed
-  after the WebStorm session — see `AI_SHOWCASE.md`.
+- **JetBrains workflow:** built with JetBrains Junie (AI Coding Agent).
+  Junie reviewed spawn fairness, fixed targets spawning outside very small
+  arenas, and added the regression test; conventions in `.junie/guidelines.md`,
+  story in `AI_SHOWCASE.md`.
 
 ## Tests
 
 ```bash
 node --test tests/game-logic.test.js
-# 11 tests: RNG determinism, difficulty ramp, spawn bounds, hit geometry,
+# 12 tests: RNG determinism, difficulty ramp, spawn bounds, hit geometry,
 # scoring/combo math, expiry, grades, leaderboard, full-session simulation
 ```
 
-Latest run: **11 pass / 0 fail** (see `test-output.txt`).
+Latest run: **12 pass / 0 fail** (see `test-output.txt`).
 
 Simulated players (seeded, 250 ms engagement) for balance reference:
 casual (55% hit rate) ≈ 1,406 pts / grade C; regular (75%) ≈ 1,895 / A;
