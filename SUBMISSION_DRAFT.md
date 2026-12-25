@@ -2,8 +2,8 @@
 
 Status: DRAFT. Devpost registration done and hackathon joined (2026-12-25);
 JetBrains trial codes redeemed and the Junie session completed (see
-`JETBRAINS_SETUP.md`). Repo publication, video upload, and final submission
-still pending account-holder review. Deadline: **2027-01-12 11:00 Pacific Time**
+`JETBRAINS_SETUP.md`). Repo published and Pages demo live 2026-12-25; video upload and final
+submission still pending account-holder review. Deadline: **2027-01-12 11:00 Pacific Time**
 (2027-01-13 03:00 Beijing). Submit early; do not edit after the deadline.
 
 ## Registration steps (account holder, in order)
@@ -82,9 +82,9 @@ Category 3); all artwork is original Canvas drawing.
 **Built with (tags):** JavaScript, HTML5 Canvas, CSS, Node.js (tests),
 JetBrains Junie
 
-**Code repository:** https://github.com/hongzhi-zhao/sky-flick  ← create & push
+**Code repository:** https://github.com/hongzhi-zhao/sky-flick
 
-**Working demo:** https://hongzhi-zhao.github.io/sky-flick/  ← enable Pages
+**Working demo:** https://hongzhi-zhao.github.io/sky-flick/
 
 **Demo video (YouTube, ≤ 3:00, public):** [paste link after upload]
 
@@ -109,8 +109,8 @@ assets, names, or artwork are used; the game is unaffiliated with Riot Games.
 ## Pre-submit checklist
 
 - [x] Junie session done; `.junie/` committed; tooling text finalized
-- [ ] Public repo with `LICENSE` visible in About; README renders correctly
-- [ ] Demo link works in a private window; game completes a full loop
+- [x] Public repo pushed 2026-12-25 with `LICENSE`; README renders correctly
+- [x] Pages demo live 2026-12-25 (HTTP 200, title verified); full-loop playtest pending
 - [ ] YouTube video public, ≤ 3:00, English narration/subtitles, no
       third-party music/trademarks; link opens logged-out
 - [ ] All Devpost text in English; Category 3 selected; bonus link added
