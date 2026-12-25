@@ -203,7 +203,7 @@
     $('endScore').textContent = lastSummary.score;
     $('endAcc').textContent = Math.round(lastSummary.accuracy * 100) + '%';
     $('endAvg').textContent = lastSummary.avgReactionMs === null ? '—' : lastSummary.avgReactionMs + ' ms';
-    $('endFast').textContent = lastSummary.fastestMs === null ? '—' : lastSummary.fastestMs + ' ms';
+    $('endFast').textContent = lastSummary.fastestMs === null ? '—' : Math.round(lastSummary.fastestMs) + ' ms';
     $('endCombo').textContent = 'x' + lastSummary.bestCombo;
     $('endHits').textContent = `${lastSummary.hits} hits · ${lastSummary.misses} miss · ${lastSummary.expired} expired`;
     const canSave = L.qualifies(loadBoard(), lastSummary.score) && lastSummary.score > 0;
