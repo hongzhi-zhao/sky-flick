@@ -79,7 +79,7 @@
 
   function drawTarget(t, nowMs) {
     const age = nowMs - t.bornAt;
-    const scaleIn = settings.reducedMotion ? 1 : Math.min(1, age / 120);
+    const scaleIn = settings.reducedMotion ? 1 : Math.max(0, Math.min(1, age / 120));
     const r = t.radius * scaleIn;
     const lifeLeft = Math.max(0, (t.expiresAt - nowMs) / (t.expiresAt - t.bornAt));
     ctx.save();
